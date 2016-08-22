@@ -24,12 +24,12 @@ tar zxf root_v6.06.04.source.tar.gz
 cd root-6.06.04/
 mkdir buildDir
 cd buildDir
-sudo apt-get install git dpkg-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
+sudo apt-get install git dpkg-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev libglu1-mesa-dev libftgl-dev graphviz-dev libqt4-dev
 cmake ..
-cmake --build . -- -j4
+cmake --build . -- -jN  # N: number of threads that should be used
 ```
 
-Before building BioDynaMo source `thisroot.sh`:
+Before building BioDynaMo, source `thisroot.sh`:
 ```
 . <path_to_root>/root-6.06.04/buildDir/bin/thisroot.sh
 ```

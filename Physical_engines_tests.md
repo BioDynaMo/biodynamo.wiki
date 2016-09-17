@@ -10,3 +10,4 @@ N | Name | URI | Performance | Crashes | Errors | Memory leaks | Multi threading
 4| Elmer | [Link](https://www.csc.fi/web/elmer) | Based on Fortran 90 (~50%), MPI support | 0% | Yes, not enough space | No | Supported | [PDF Report](https://drive.google.com/open?id=0B75t51gFhmWOOGlZWDVEOXBETms)
 5| ReactPhysics3D | [Link](http://http://www.reactphysics3d.com/) | MPI Support | 0% | 0% | No | Supported | [PDF report](https://drive.google.com/file/d/0B76ix9ZRlq0YMFgxWFFJYmwzUG8/view?usp=sharing)
 6| Lightweight and Simple 3D Open Source Physics Engine in C++ | [Link](https://github.com/RandyGaul/qu3e) | MPI Support | 0% | Yes, memory problems | No | Supported | [PDF report](https://drive.google.com/file/d/0B76ix9ZRlq0YbFN3QTJiU0pfMVU/view?usp=sharing)
+7| LAMMPS | [Link](http://lammps.sandia.gov) | MPI, CUDA | 0% | 0% | Checking in progress.. | Supported | [RTF report](https://drive.google.com/open?id=0B75t51gFhmWORFNqYVEtRU9FTG8) 

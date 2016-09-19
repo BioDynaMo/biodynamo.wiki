@@ -13,12 +13,4 @@ N | Name | URI | Performance | Crashes | Errors | Memory leaks | Multi threading
 7| LAMMPS | [Link](http://lammps.sandia.gov) | MPI, CUDA | 0% | 0% | < 0.1% | Supported | [RTF report](https://drive.google.com/open?id=0B75t51gFhmWORFNqYVEtRU9FTG8) 
 8| Advanced Simulation Library | [Link](http://asl.org.il) | | N/A | Segmentation fault (core dumped) | N/A | | [RTF report](https://drive.google.com/open?id=1OCCn6FXcidhFcOipPYn043ZmbY8Cn5uW_BFiaJXBFrI) 
 
-Evgeniy Zykov, [19.09.16 18:54]
-Name: Newton dynamics
-URL: http://newtondynamics.com
-Performance: 
-Crashes: the libraries incompatibility
-Errors: the libraries incompatibility
-Memory leaks: not tested
-MultiThreads: Support
 

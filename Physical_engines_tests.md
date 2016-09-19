@@ -3,7 +3,7 @@
 
 N | Name | URI | Performance | Crashes | Errors | Memory leaks | Multi threading | Extended report link 
 ---|----- |-----|------------ |-------- |--------|--------------|----------------|---------------------
-0|Newton Dynamics| [Link](http://newtondynamics.com/)| ... | ... | ... | ... | ... |
+0|Newton Dynamics| [Link](http://newtondynamics.com/)| MPI, GPU optional | the libraries incompatibility | the libraries incompatibility | not tested | supported | [RTF Report](https://drive.google.com/open?id=0B1Rpna8jjMI0MG5Rb1VBT0Fxbk0)
 1| MOOSE | [Link](http://mooseframework.org/)| Cluster support, MPI Support | 0% | 0,1% due to problem for task params | No | Yes, MPI | [PDF Report](https://www.dropbox.com/s/kf3mecd7cl3k677/BioDynaMo-MOOSE-Report.pdf?dl=0)
 2| SOFA framework | [Link](https://www.sofa-framework.org) | CUDA | Yes | Yes | ~3% | Supported | [PDF Report](https://drive.google.com/file/d/0B75t51gFhmWOUzg0NjZKUE5wNUU/view?usp=sharing), [Full logs](https://drive.google.com/file/d/0B75t51gFhmWON3Z0NHBMTlAyYms/view?usp=sharing)
 3| Pets | [Link](http://www.mcs.anl.gov/petsc/) | MPI, CUDA | 0% | 0% | No | Supported | [RTF repot](https://drive.google.com/open?id=0B75t51gFhmWOYlBqY19maHhjNW8)
@@ -12,4 +12,13 @@ N | Name | URI | Performance | Crashes | Errors | Memory leaks | Multi threading
 6| Lightweight and Simple 3D Open Source Physics Engine in C++ | [Link](https://github.com/RandyGaul/qu3e) | MPI Support | 0% | Yes, memory problems | No | Supported | [PDF report](https://drive.google.com/file/d/0B76ix9ZRlq0YbFN3QTJiU0pfMVU/view?usp=sharing)
 7| LAMMPS | [Link](http://lammps.sandia.gov) | MPI, CUDA | 0% | 0% | < 0.1% | Supported | [RTF report](https://drive.google.com/open?id=0B75t51gFhmWORFNqYVEtRU9FTG8) 
 8| Advanced Simulation Library | [Link](http://asl.org.il) | | N/A | Segmentation fault (core dumped) | N/A | | [RTF report](https://drive.google.com/open?id=1OCCn6FXcidhFcOipPYn043ZmbY8Cn5uW_BFiaJXBFrI) 
+
+Evgeniy Zykov, [19.09.16 18:54]
+Name: Newton dynamics
+URL: http://newtondynamics.com
+Performance: 
+Crashes: the libraries incompatibility
+Errors: the libraries incompatibility
+Memory leaks: not tested
+MultiThreads: Support
 

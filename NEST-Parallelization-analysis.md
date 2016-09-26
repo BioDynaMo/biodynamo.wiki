@@ -41,7 +41,7 @@ node list became so large that it could no longer be cached efficiently. In this
 
 **Devices.** So far we assumed that nodes correspond to neurons. We will now discuss nodes representing devices, such as spike injectors and recorders. There are two types of devices: recording devices and stimulation devices. Recording devices measure the state of one or more neurons and write the data to disk. If nodes on different virtual processes are assigned to the same device, each of the virtual processes gets its own instance of the recording device. This has two advantages: (i) the measured data need not be transmitted between virtual processes; (ii) each device instance can write to its own local disk. Stimulation devices supply signals to one or more neurons, thereby manipulating their state. Again, each virtual process has its own instance of a given stimulation device to reduce the amount of data that must be exchanged between virtual processes. For some stimulation devices which produce random signals we must ensure that all instances in different virtual processes produce identical signals. Thus, these devices cannot use the random number generator of the virtual process, but have their own random number generators, initialized with identical seeds.
 
-### Connections
+### 2.2 Connections
 
 A connection between two nodes is defined by at least four numbers: the **gid** of the sending node, the **gid** of the receiving node, a weight, and a delay. More complicated connections have weights that change, depending on the activity of the connected nodes. 
 

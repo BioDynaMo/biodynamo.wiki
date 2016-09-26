@@ -3,7 +3,7 @@
 
 N | Name | URI | Performance | Crashes | Errors | Memory leaks | Multi threading | Diffusion of substances |soft body dynamics|Extended report link 
 ---|----- |-----|------------ |-------- |--------|--------------|----------------|---------------------|--------|-------
-0|Newton Dynamics| [Link](http://newtondynamics.com/)| MPI, GPU optional | the libraries incompatibility | the libraries incompatibility | not tested | supported | |[RTF Report](https://drive.google.com/open?id=0B1Rpna8jjMI0MG5Rb1VBT0Fxbk0)
+0|Newton Dynamics| [Link](http://newtondynamics.com/)| MPI, GPU optional | the libraries incompatibility | the libraries incompatibility | not tested | supported | | |[RTF Report](https://drive.google.com/open?id=0B1Rpna8jjMI0MG5Rb1VBT0Fxbk0)
 1| MOOSE | [Link](http://mooseframework.org/)| Cluster support, MPI Support | 0% | 0,1% due to problem for task params | No | Yes, MPI || |[PDF Report](https://www.dropbox.com/s/kf3mecd7cl3k677/BioDynaMo-MOOSE-Report.pdf?dl=0)
 2| SOFA framework | [Link](https://www.sofa-framework.org) | CUDA | Yes | Yes | ~3% | Supported |  | |[PDF Report](https://drive.google.com/file/d/0B75t51gFhmWOUzg0NjZKUE5wNUU/view?usp=sharing), [Full logs](https://drive.google.com/file/d/0B75t51gFhmWON3Z0NHBMTlAyYms/view?usp=sharing)
 3| Pets | [Link](http://www.mcs.anl.gov/petsc/) | MPI, CUDA | 0% | 0% | No | Supported | | |[RTF repot](https://drive.google.com/open?id=0B75t51gFhmWOYlBqY19maHhjNW8)

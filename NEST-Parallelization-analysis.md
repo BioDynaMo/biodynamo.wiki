@@ -25,7 +25,7 @@ Each virtual process manages the memory for its nodes. In addition, each virtual
    <td width="60%">
      <img src="http://gdurl.com/kPer"/>
    <td>
-<b>Fig. 1.</b> Distributed and multi-threaded network representation. (A) The network as a directed graph. (B) Sketch of the distribution of four virtual processes onto two MPI processes, P 0 and P 1 . (C) Collapsed node lists of the two MPI processes containing the nodes of two VPs each. The first column shows the node’s **gid**, the second contains the VP a node is assigned to; ’-’ indicates that a node is created for each VP. The third column contains the node type: **pg**, Poisson spike generator device; **vm**, voltmeter device; **iaf**, integrate-and-fire model neurons.
+<b>Fig. 1.</b> Distributed and multi-threaded network representation. (A) The network as a directed graph. (B) Sketch of the distribution of four virtual processes onto two MPI processes, P<sub>0</sub> and P<sub>1</sub> . (C) Collapsed node lists of the two MPI processes containing the nodes of two VPs each. The first column shows the node’s <b>gid</b>, the second contains the VP a node is assigned to; ’-’ indicates that a node is created for each VP. The third column contains the node type: <b>pg</b>, Poisson spike generator device; <b>vm</b>, voltmeter device; <b>iaf</b>, integrate-and-fire model neurons.
 </table>
 
 This representation has the following advantages: (i) we can access each node directly with its **gid** as index to the node list on any virtual process; (ii) each virtual process knows the type of each node in the network; (iii) there is no memory overhead for pure multi-threaded simulations.

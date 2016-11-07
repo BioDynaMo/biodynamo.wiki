@@ -53,13 +53,12 @@ communicate and collaborate.
 
 ###	Communication
 * Mailing List - community discussion that everybody sees = speak to the community -  [biodynamo-dev](biodynamo-dev@cern.ch),  [biodynamo-talk](biodynamo-talk@cern.ch)
-*	Development [Chat](https://gitter.im/BioDynaMo/biodynamo) on Gitter - real time communication
+*	Development [Chat](https://cernopenlab.slack.com/messages/biodynamo/) on Slack - real time communication
 * Skype calls - discussions for subgroup - presentations
 * [Gitbooks](https://biodynamo.gitbooks.io/biodynamo-development-documentation/content/) - Documentation
 
 ### Collaboration
-* [JIRA](https://its.cern.ch/jira/projects/BIOD) - project management and issue tracking - [Introduction](https://www.youtube.com/watch?v=sGdVEbHTI1A)
-* [GIT](https://github.com/BioDynamo/biodynamo) - code repository
+* [GIT](https://github.com/BioDynamo/biodynamo) - code repository, issue tracker, wiki
 
 ## Architecture
 to be added soon
@@ -94,7 +93,7 @@ We are following the Git Workflow proposed by Vincent Driessen in his blog post:
 
 **Git Commit Message Guide:**
 
-Taken from a great blog post of [Chris Beams](http://chris.beams.io/posts/git-commit/)
+Taken from a great blog post from [Chris Beams](http://chris.beams.io/posts/git-commit/)
 
 1. Separate subject from body with a blank line
 2. Capitalize the subject line
@@ -147,7 +146,7 @@ git merge --no-ff
 
 **Branch Name Convention**
 
-Name the branch after the JIRA ticket you are working on (e.g. `BIOD-123`).
+Name the branch after the ticket you are working on (e.g. `123`).
 
 ### Setting-Up the Development Environment - Ubuntu
 
@@ -194,9 +193,9 @@ This section will help you to set-up the development environment. Please also ha
 
 Finally, we are ready to get some work done!
 
-1. Go to JIRA and select a ticket that you want to work on and assign it to yourself
+1. Go to "Issues" and select a ticket that you want to work on and assign it to yourself
 
-    Let's assume it is `BIOD-123`
+    Let's assume it is `123`
 
 2. Checkout your `master` branch
 
@@ -211,7 +210,7 @@ Finally, we are ready to get some work done!
 4. Create the feature branch
 
     ```
-    git checkout -b BIOD-123
+    git checkout -b 123
     ```
 5. Make your changes
 6. Get updates from the remote `master` branch that have been added in the meantime
@@ -233,14 +232,14 @@ Finally, we are ready to get some work done!
 9. Push your changes or go back to point 5
 
     ```
-    git push origin BIOD-123
+    git push origin 123
     ```
 10. If Travis-CI reports a passing build it is ready to be merged into `master`. Therefore ping me on our dev chat.
 
 ## Checklist:
 - [ ] [Sign up](https://simba3.web.cern.ch/simba3/SelfSubscription.aspx?groupName=biodynamo-dev) for the `biodynamo-dev@cern.ch` mailing list
 - [ ] Request membership for our git repository
-- [ ] Bookmark the [development chat](https://gitter.im/BioDynaMo/biodynamo) on Gitter
+- [ ] Bookmark the [development chat](https://cernopenlab.slack.com/messages/biodynamo/) on Slack
 - [ ] Introduce yourself - short bio and picture
 - [ ] Participate in discussions
 - [ ] Start contributing on introductory tickets

@@ -159,6 +159,14 @@ This section will help you to set-up the development environment. Please also ha
     ```
     This command installs `git` code repository client, `g++` compiler, `cmake` build tool, `valgrind` a tool to debug and profile programs and `doxygen` used to generate documentation from source code comments.
 
+    ```
+    wget https://root.cern.ch/download/root_v6.06.04.Linux-ubuntu14-x86_64-gcc4.8.tar.gz 2> /dev/null
+    tar zxf root_v6.06.04.Linux-ubuntu14-x86_64-gcc4.8.tar.gz > /dev/null
+    cd root
+    . bin/thisroot.sh  
+    ```
+    Download, unzip and set environment variables for ROOT
+
 2. Set-up git
 
     ```

@@ -7,7 +7,7 @@ by Lukas Breitwieser - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa
 A very warm welcome to BioDynaMo and thank you for your interest! This guide will help you get started. It introduces you to the project, the community and our software development approach. It was inspired by the [OpenMRS Developers Guide](https://flossmanuals.net/openmrs-developers-guide/) as well as  conventions and best practices used in the software industry.
 
 ### Who Should Read This Guide?
-The target audience for this document is anyone who wants to build, contribute or learn more about BioDynaMo. Everyone has a different background, you might be new to C++ programming, simulation software or software development in general. This doesn't mean you cannot be a valuable contributer! This guide will help you fill in the blanks.
+The target audience for this document is anyone who wants to build, contribute or learn more about BioDynaMo. Everyone has a different background, you might be new to C++ programming, simulation software or software development in general. This doesn't mean you cannot be a valuable contributor! This guide will help you fill in the blanks.
 
 We did our best to be as concise as possible. If you make it to the end of this guide you will…
 * understand the vision of BioDynaMo
@@ -72,7 +72,7 @@ At BioDynaMo we are aiming to develop a high quality software product. The follo
 * Doxygen Documentation
 * Git Conventions
 * Test driven development (TDD)
-* Continues Integration (CI)
+* Continues integration (CI)
 
 A coding standard is a set of guidelines and best practices which improve readability and maintainability of a code base. Code is more often read than rewritten. Therefore it is important that a developer quickly understands a piece of code even if it was written by someone else. A coding standard helps to achieve that. We are using the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
 
@@ -89,7 +89,7 @@ More information:
 
 **Git Workflow:**
 
-We are following the Git Workflow proposed by Vincent Driessen in his blog post: [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) with the modification that his `develop` branch is our `master` branch and his `master` branch will be replaced with `release`
+We are following the Git workflow proposed by Vincent Driessen in his blog post: [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) with the modification that his `develop` branch is our `master` branch and his `master` branch will be replaced with `release`
 
 **Git Commit Message Guide:**
 
@@ -137,7 +137,7 @@ Use `git commit` without the `-m` switch to write a commit body.
 
 **Master Branch**
 
-Each commit of the master branch should pass the CI build. Therefore all development should be carried out in a feature/hotfix branch. Once development has been finished and the build passes, it can be merged back into `master`.
+Each commit in the master branch should pass the CI build. Therefore all development should be carried out in a feature/hotfix branch. Once development has been finished and the build passes, it can be merged back into `master`.
 
 Merging should always be done without fast-forwarding to preserve history
 ```
@@ -153,19 +153,17 @@ Name the branch after the ticket you are working on (e.g. `123`).
 This section will help you to set-up the development environment. Please also have a look at [README.md](https://github.com/BioDynamo/biodynamo) which contains the most up to date information.
 
 1. Install prerequisites
-
+    Install `git` code repository client, `g++` compiler, `cmake` build tool, `valgrind` a tool to debug and profile programs and `doxygen` used to generate documentation from source code comments.
     ```
     sudo apt-get install git g++ cmake valgrind doxygen
     ```
-    This command installs `git` code repository client, `g++` compiler, `cmake` build tool, `valgrind` a tool to debug and profile programs and `doxygen` used to generate documentation from source code comments.
-
+    Download, unzip and set environment variables for ROOT.
     ```
     wget https://root.cern.ch/download/root_v6.06.04.Linux-ubuntu14-x86_64-gcc4.8.tar.gz 2> /dev/null
     tar zxf root_v6.06.04.Linux-ubuntu14-x86_64-gcc4.8.tar.gz > /dev/null
     cd root
     . bin/thisroot.sh  
     ```
-    Download, unzip and set environment variables for ROOT
 
 2. Set-up git
 

@@ -155,7 +155,7 @@ This section will help you to set-up the development environment. Please also ha
 1. Install prerequisites
     Install `git` code repository client, `g++` compiler, `cmake` build tool, `valgrind` a tool to debug and profile programs and `doxygen` used to generate documentation from source code comments.
     ```
-    sudo apt-get install git g++ cmake valgrind doxygen
+    sudo apt-get install -y git g++ cmake valgrind doxygen python clang-format-3.7 lcov
     ```
     Download, unzip and set environment variables for ROOT.
     ```

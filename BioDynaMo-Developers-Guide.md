@@ -184,16 +184,10 @@ This section will help you to set-up the development environment. Please also ha
     cmake ..
     make
     ```
-5. Execute all tests (this step will take ~30 min)
-
+5. Execute all tests
     ```
     make check
     ```
-    Most of the time is spent on valgrind which tests if BioDynaMo is leaking memory. If you are only interested if the unit tests produce the required results run:
-    ```
-    ./runBiodynamoTests
-    ```
-    But: before you commit you must run `make check`!
 
 ### Development Workflow
 

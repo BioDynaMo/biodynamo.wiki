@@ -192,49 +192,8 @@ This section will help you to set-up the development environment. Please also ha
 ### Development Workflow
 
 Finally, we are ready to get some work done!
+see [README](https://github.com/BioDynaMo/biodynamo) for our process to contribute code
 
-1. Go to "Issues" and select a ticket that you want to work on and assign it to yourself
-
-    Let's assume it is `123`
-
-2. Checkout your `master` branch
-
-    ```
-    git checkout master
-    ```
-3. Get latest version of `master`
-
-    ```
-    git pull --rebase origin master
-    ```
-4. Create the feature branch
-
-    ```
-    git checkout -b 123
-    ```
-5. Make your changes
-6. Get updates from the remote `master` branch that have been added in the meantime
-
-    ```
-    git pull --rebase origin master
-    ```
-7. Run the tests
-
-    ```
-    make check
-    ```
-8. Commit (have a look at the commit message convention)
-
-    ```
-    git add -i
-    git commit
-    ```
-9. Push your changes or go back to point 5
-
-    ```
-    git push origin 123
-    ```
-10. If Travis-CI reports a passing build it is ready to be merged into `master`. Therefore ping me on our dev chat.
 
 ## Checklist:
 - [ ] [Sign up](https://simba3.web.cern.ch/simba3/SelfSubscription.aspx?groupName=biodynamo-dev) for the `biodynamo-dev@cern.ch` mailing list

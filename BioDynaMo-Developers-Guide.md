@@ -55,7 +55,7 @@ communicate and collaborate.
 * Mailing List - community discussion that everybody sees = speak to the community -  [biodynamo-dev](biodynamo-dev@cern.ch),  [biodynamo-talk](biodynamo-talk@cern.ch)
 *	Development [Chat](https://cernopenlab.slack.com/messages/biodynamo/) on Slack - real time communication
 * Skype calls - discussions for subgroup - presentations
-* [Gitbooks](https://biodynamo.gitbooks.io/biodynamo-development-documentation/content/) - Documentation
+* Documentation - Github Wiki, Doxygen, `doc` folder in code repository
 
 ### Collaboration
 * [GIT](https://github.com/BioDynamo/biodynamo) - code repository, issue tracker, wiki
@@ -197,8 +197,7 @@ see [README](https://github.com/BioDynaMo/biodynamo) for our process to contribu
 
 ## Checklist:
 - [ ] [Sign up](https://simba3.web.cern.ch/simba3/SelfSubscription.aspx?groupName=biodynamo-dev) for the `biodynamo-dev@cern.ch` mailing list
-- [ ] Request membership for our git repository
 - [ ] Bookmark the [development chat](https://cernopenlab.slack.com/messages/biodynamo/) on Slack
 - [ ] Introduce yourself - short bio and picture
 - [ ] Participate in discussions
-- [ ] Start contributing on introductory tickets
+- [ ] Start contributing

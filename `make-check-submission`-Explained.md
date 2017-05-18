@@ -15,9 +15,9 @@ Since it possibly outputs a lot of information, this page explains how to interp
 
 [Here](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836) an example of a **passing build**, but with issues in many categories -- these issues must be fixed as well:
   * [Compiler warning](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L936-L940)
-  * [`clang-format` reports issues](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1059-L1079) 
-  * [Since there were issues, they are displayed](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1047-L1051)
+  * [`clang-format` reports issues](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1047-L1051) 
+  * [Since there were issues, they are displayed](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1059-L1079)
   * [`clang-tidy` reports issues](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1086-L1093)
   * [Since there were issues, they are displayed](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1100-L1114)
-  * [`cpplint` reports issues](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1122-L1129)
+  * [`cpplint` reports issues](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1119-L1129)
   * [doxygen reports issues](https://travis-ci.org/BioDynaMo/biodynamo/jobs/233636836#L1133-L1142)

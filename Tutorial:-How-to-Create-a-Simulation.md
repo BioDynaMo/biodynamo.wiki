@@ -41,3 +41,5 @@ What is left to do is start the simulation and optionally enable live visualizat
     scheduler.Simulate(100);
 
 Build the executable according to [need reference here!]. To display the live visualization, you simply open ParaView and select `Catalyst --> Connect`. It is recommended that you pause the simulation before running it to avoid the simulation being completed too early (`Catalyst --> Pause Simulation`).
+
+Find the complete code for this example in demo/cell_division_module.h

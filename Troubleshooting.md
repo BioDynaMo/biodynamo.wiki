@@ -1,3 +1,19 @@
+## Linux installation
+
+### libGL error...
+
+Envountered the following error message right after launch of Paraview (ubuntu 16.10 within virtualbox)
+```
+libGL error: unable to load driver: swrast_dri.so
+libGL error: failed to load driver: swrast
+```
+
+Library within the snap should be picked up, but isn't. Following workaround fixes the issue:
+```
+sudo mv /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so.backup
+sudo ln -s /snap/biodynamo/current/usr/lib/x86_64-linux-gnu/dri/swrast_dri.so /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
+```
+
 ## ROOT
 
 ### undefined reference to `TROOT::...`
